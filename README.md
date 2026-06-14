@@ -1,4 +1,4 @@
-# JavaLog Express
+# Java LogExpress
 
 ## Projeto Prático Final – Programação Orientada a Objetos
 
